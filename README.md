@@ -1,0 +1,48 @@
+<img width="100%" src="assets/jojo.jpg" alt="JOJO — Joseph Joestar, with his striped scarf and clackers">
+
+# Joseph Zhang · JoJo
+
+**Your next line is… “Where’s the code?”** [Right here ↗](https://github.com/Jo85dingzhen?tab=repositories)
+
+I build tools for people who need to check where an answer came from. At the University of Pittsburgh, I study Business Information Systems and Business Analytics, minor in Computer Science, and teach Java labs.
+
+[Pitt HAT Lab](#research)　·　[Projects](#projects)　·　[LinkedIn ↗](https://www.linkedin.com/in/yundi-zhang-1b4682329/)
+
+<a id="projects"></a>
+<img src="assets/featured.svg" width="100%" alt="01 — Featured project">
+
+### [Justice for Jacky Liang](https://justiceforjackyliang.com/)
+
+<a href="https://justiceforjackyliang.com/"><img align="right" width="32%" src="assets/vigil.jpg" alt="Flowers and a portrait held up at the Brooklyn vigil"></a>
+
+Vigil notices were scattered across local news and community posts. I built a bilingual archive so visitors can find an event by city or date, check the source and see what’s still unconfirmed.
+
+**135 event records · Dec 2026** · JavaScript · D3.js · GitHub Pages
+
+[Live site](https://justiceforjackyliang.com/) · [Case study](portfolio/jacky.md) · [Source code](https://github.com/Jo85dingzhen/justice-for-jacky)
+
+<br clear="all">
+
+<sub>Brooklyn vigil photograph © 2026 [Yang Li](https://commons.wikimedia.org/wiki/File:Community_Candlelight_Vigil_after_the_Killing_of_Jacky_Jie_Cai_Liang_-_Fort_Hamilton_Parkway,_Brooklyn,_New_York_City_-_2026-12-12_-_011.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub>
+
+<a id="research"></a>
+<img src="assets/research.svg" width="100%" alt="02 — Research and code">
+
+**[Financial Monitor Agent ↗](https://github.com/Jo85dingzhen/financial-monitor-agent)**  
+A LangGraph workflow groups related financial stories and checks sources, names and dates before publishing a report.
+
+**[Gaze-aware robotics ↗](https://github.com/Jo85dingzhen/neon_player_tag_3d)**  
+At Pitt’s HAT Lab, I aligned eye gaze, hand tracking and video from 10 participants. The linked Python tool maps AprilTag positions into room coordinates. This work contributed to an IROS 2026 late-breaking poster.
+
+**[Personalized image captioning ↗](https://github.com/Jo85dingzhen/Multimodal-Visual-Persuasion-Analysis-Agent)**  
+Can a model better predict how someone will describe an ad if it knows their personality responses? This experiment tests that question against real captions.
+
+<img src="assets/field.svg" width="100%" alt="03 — Field notes">
+
+- **Hardware Hack NYC** · First place, 2026
+- **SteelHacks XII** · Game Changers Award, 2025. I co-built HejGO, a React game that turns PDFs into levels and quizzes.
+- **UnionPay International** · During my internship, I built a Python lookup tool for 26,684 card-acceptance records.
+
+**Tools**　Python · TypeScript · Java · C# · SQL · LangGraph · React · Unity
+
+[← TO BE CONTINUED](https://github.com/Jo85dingzhen?tab=repositories)

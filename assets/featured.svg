@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="55" viewBox="0 0 920 55">
+<defs><pattern id="dot" width="5" height="5" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#12100e" opacity=".26"/></pattern></defs>
+<path fill="#12100e" d="M0 0H920V55H0Z"/><path d="M0 0H98L80 55H0Z" fill="#f23824"/>
+<path d="M388 3H917V52H370Z" fill="#fff1d1"/><path d="M739 3H917V52H721Z" fill="url(#dot)"/>
+<g font-weight="900" font-family="Arial, Helvetica, sans-serif" font-style="italic" fill="#fff1d1">
+<text x="22" y="39" font-size="34">01</text><text x="110" y="37" font-size="24" letter-spacing=".7">FEATURED PROJECT</text></g>
+<path d="M400 3h9l-18 49h-9zm15 0h4l-18 49h-4zm10 0h3l-18 49h-3z" fill="#12100e"/>
+<path d="M460 28L821 26V30Z" fill="#12100e"/>
+<g transform="translate(861 27) rotate(-13)"><polygon points="0,-13 3,-4 13,-4 5,2 8,12 0,6 -8,12 -5,2 -13,-4 -3,-4" transform="scale(1.7)" fill="#e23520" stroke="#12100e" stroke-width="1.5"/></g></svg>
