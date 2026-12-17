@@ -6,7 +6,7 @@
 
 I build tools for people who need to check where an answer came from. At the University of Pittsburgh, I study Business Information Systems and Business Analytics, minor in Computer Science, and teach Java labs.
 
-[Pitt HAT Lab](#research)　·　[Projects](#projects)　·　[LinkedIn ↗](https://www.linkedin.com/in/yundi-zhang-1b4682329/)
+[Pitt HAT Lab](#research)　·　[Projects](#projects)　·　[LinkedIn ↗](https://www.linkedin.com/in/yundi-zhang-psm1-1b4682329/)
 
 <a id="projects"></a>
 <img src="assets/featured.svg" width="100%" alt="01 — Featured project">
