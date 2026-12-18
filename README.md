@@ -37,6 +37,18 @@ Where can I grab a free bite between classes? I built a map that brings campus a
 
 <br clear="all">
 
+### [Into Art · 入画](https://jo85dingzhen.github.io/ruhua/)
+
+<a href="https://www.youtube.com/watch?v=1Qf87eD8E-M"><img align="right" width="38%" src="assets/ruhua.gif" alt="Watch 44 seconds of gameplay from Into Art on YouTube"></a>
+
+What would you see if you stood outside a lit window in *The Starry Night* and turned around? I built a browser game where you can walk through five paintings by Van Gogh and Monet. Get close to a wall and watch the light catch the ridges of paint.
+
+**5 paintings · 20 story stops** · TypeScript · Three.js · WebGL 2
+
+[Play in your browser](https://jo85dingzhen.github.io/ruhua/) · [Watch on YouTube · 44s](https://www.youtube.com/watch?v=1Qf87eD8E-M) · [Project page](https://github.com/Jo85dingzhen/ruhua)
+
+<br clear="all">
+
 ### Recent projects
 
 | Project | What you can explore |
