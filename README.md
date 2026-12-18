@@ -6,7 +6,7 @@
 
 I build tools for people who need to check where an answer came from. At the University of Pittsburgh, I study Business Information Systems and Business Analytics, minor in Computer Science, and teach Java labs.
 
-[Pitt HAT Lab](#research)　·　[Projects](#projects)　·　[LinkedIn ↗](https://www.linkedin.com/in/yundi-zhang-psm1-1b4682329/)
+[Pitt HAT Lab](#research)　·　[Featured](#projects)　·　[Recent projects](#recent-projects)　·　[LinkedIn ↗](https://www.linkedin.com/in/yundi-zhang-psm1-1b4682329/)
 
 <a id="projects"></a>
 <img src="assets/featured.svg" width="100%" alt="01 — Featured projects">
@@ -33,9 +33,18 @@ Where can I grab a free bite between classes? I built a map that brings campus a
 
 **123 schools · 98 cities and college towns** · Python · JavaScript · Leaflet · GitHub Actions
 
-[Explore New York](https://jo85dingzhen.github.io/Edu-Eat/?city=new-york) · [Pitt and CMU](https://jo85dingzhen.github.io/Edu-Eat/?city=pittsburgh) · [Source code](https://github.com/Jo85dingzhen/Edu-Eat)
+[Free food in NYC](https://jo85dingzhen.github.io/Edu-Eat/?city=new-york&food=free) · [Pitt and CMU](https://jo85dingzhen.github.io/Edu-Eat/?city=pittsburgh) · [Source code](https://github.com/Jo85dingzhen/Edu-Eat)
 
 <br clear="all">
+
+### Recent projects
+
+| Project | What you can explore |
+| --- | --- |
+| **[CareDoer & CareDoDo](https://github.com/Jo85dingzhen/caredoer-phase1-preview)** | Follow a [caregiver training pathway](https://jo85dingzhen.github.io/caredoer-phase1-preview/) from job requirements to credentials, or try the family care request demo in [English](https://jo85dingzhen.github.io/caredoer-phase1-preview/caredodo/index.html#/en) or [中文](https://jo85dingzhen.github.io/caredoer-phase1-preview/caredodo/index.html#/zh). |
+| **[AUTOCPR](https://github.com/Jo85dingzhen/autocpr)** | A [prototype site for ALLCPR](https://jo85dingzhen.github.io/autocpr/) that walks visitors through the training center model, locations and frequently asked questions. |
+| **[Freight Intelligence](https://github.com/Jo85dingzhen/China-South-America-Freight-Intelligence)** | Compare China–South America freight forecasts and see how fuel costs, exchange rates and news affect a route’s outlook. |
+| **[ClearPath](https://github.com/Jo85dingzhen/Clear-path)** | A prototype that routes international students’ questions about banking, taxes and money transfers to specialized agents. |
 
 <a id="research"></a>
 <img src="assets/research.svg" width="100%" alt="02 — Research and code">
