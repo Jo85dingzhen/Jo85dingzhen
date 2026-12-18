@@ -74,7 +74,6 @@ Can a model better predict how someone will describe an ad if it knows their per
 
 - **Hardware Hack NYC** · First place, 2026
 - **SteelHacks XII** · Game Changers Award, 2025. I co-built HejGO, a React game that turns PDFs into levels and quizzes.
-- **UnionPay International** · During my internship, I built a Python lookup tool for 26,684 card-acceptance records.
 
 **Tools**　Python · TypeScript · Java · C# · SQL · LangGraph · React · Unity
 
