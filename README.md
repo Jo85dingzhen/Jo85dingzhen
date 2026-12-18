@@ -9,7 +9,7 @@ I build tools for people who need to check where an answer came from. At the Uni
 [Pitt HAT Lab](#research)　·　[Projects](#projects)　·　[LinkedIn ↗](https://www.linkedin.com/in/yundi-zhang-psm1-1b4682329/)
 
 <a id="projects"></a>
-<img src="assets/featured.svg" width="100%" alt="01 — Featured project">
+<img src="assets/featured.svg" width="100%" alt="01 — Featured projects">
 
 ### [Justice for Jacky Liang](https://justiceforjackyliang.com/)
 
@@ -24,6 +24,18 @@ Vigil notices were scattered across local news and community posts. I built a bi
 <br clear="all">
 
 <sub>Brooklyn vigil photograph © 2026 [Yang Li](https://commons.wikimedia.org/wiki/File:Community_Candlelight_Vigil_after_the_Killing_of_Jacky_Jie_Cai_Liang_-_Fort_Hamilton_Parkway,_Brooklyn,_New_York_City_-_2026-12-12_-_011.jpg) · [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/)</sub>
+
+### [EduEat](https://jo85dingzhen.github.io/Edu-Eat/)
+
+<a href="https://jo85dingzhen.github.io/Edu-Eat/?city=new-york"><img align="right" width="38%" src="https://raw.githubusercontent.com/Jo85dingzhen/Edu-Eat/main/docs/new-york.png" alt="EduEat campus map and public events in New York"></a>
+
+Where can I grab a free bite between classes? I built a map that brings campus and city calendars together. It distinguishes free food from free admission and links each event to the organizer.
+
+**123 schools · 98 cities and college towns** · Python · JavaScript · Leaflet · GitHub Actions
+
+[Explore New York](https://jo85dingzhen.github.io/Edu-Eat/?city=new-york) · [Pitt and CMU](https://jo85dingzhen.github.io/Edu-Eat/?city=pittsburgh) · [Source code](https://github.com/Jo85dingzhen/Edu-Eat)
+
+<br clear="all">
 
 <a id="research"></a>
 <img src="assets/research.svg" width="100%" alt="02 — Research and code">
