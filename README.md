@@ -53,8 +53,6 @@ What would you see if you stood outside a lit window in *The Starry Night* and t
 
 | Project | What you can explore |
 | --- | --- |
-| **[CareDoer & CareDoDo](https://github.com/Jo85dingzhen/caredoer-phase1-preview)** | Follow a [caregiver training pathway](https://jo85dingzhen.github.io/caredoer-phase1-preview/) from job requirements to credentials, or try the family care request demo in [English](https://jo85dingzhen.github.io/caredoer-phase1-preview/caredodo/index.html#/en) or [中文](https://jo85dingzhen.github.io/caredoer-phase1-preview/caredodo/index.html#/zh). |
-| **[AUTOCPR](https://github.com/Jo85dingzhen/autocpr)** | A [prototype site for ALLCPR](https://jo85dingzhen.github.io/autocpr/) that walks visitors through the training center model, locations and frequently asked questions. |
 | **[Freight Intelligence](https://github.com/Jo85dingzhen/China-South-America-Freight-Intelligence)** | Compare China–South America freight forecasts and see how fuel costs, exchange rates and news affect a route’s outlook. |
 | **[ClearPath](https://github.com/Jo85dingzhen/Clear-path)** | A prototype that routes international students’ questions about banking, taxes and money transfers to specialized agents. |
 
